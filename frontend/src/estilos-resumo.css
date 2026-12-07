@@ -1,0 +1,39 @@
+/* Identidade editorial exclusiva do Resumo; não altera outras páginas. */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+.pagina-resumo{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#111317;max-width:1200px;margin:0 auto;min-width:0}
+.pagina-resumo .resumo-microtitulo{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#64748b}
+.pagina-resumo .resumo-titulo{font-family:'Newsreader',Georgia,serif;font-weight:500;font-size:clamp(30px,3vw,38px);line-height:1.12;color:#111317;letter-spacing:-.025em}
+.pagina-resumo .resumo-subtitulo{font-family:'Newsreader',Georgia,serif;font-size:27px;line-height:1.2;font-weight:500;color:#111317;letter-spacing:-.02em}
+.pagina-resumo .resumo-descricao{font-size:12px;color:#64748b}
+.pagina-resumo .resumo-seletor{box-shadow:0 1px 2px rgba(15,23,42,.025)}
+.pagina-resumo .resumo-indicadores{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:#fff;border:1px solid #e4e7ec;border-radius:4px;overflow:hidden}
+.pagina-resumo .resumo-indicador{padding:19px 14px;min-width:0;min-height:130px;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid #e4e7ec}
+.pagina-resumo .resumo-indicador:last-child{border-right:0}
+.pagina-resumo .resumo-indicador-destaque{background:#fafaf9}
+.pagina-resumo .resumo-indicador-topo{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;font-family:'JetBrains Mono',monospace;font-size:9px;text-transform:uppercase;letter-spacing:.06em;line-height:1.55;font-weight:500;color:#64748b}
+.pagina-resumo .resumo-ponto{width:6px;height:6px;flex-shrink:0;border-radius:50%;background:#cbd5e1;margin-top:4px}
+.pagina-resumo .resumo-ponto-verde{background:#31836b}
+.pagina-resumo .resumo-ponto-vermelho{background:#b95a56}
+.pagina-resumo .resumo-ponto-ambar{background:#d7a244}
+.pagina-resumo .resumo-indicador-valor{font-family:'Newsreader',Georgia,serif;font-size:clamp(18px,1.7vw,27px);line-height:1.2;letter-spacing:-.025em;white-space:normal;overflow-wrap:anywhere;color:#111317;font-variant-numeric:tabular-nums}
+.pagina-resumo .resumo-valor-verde{color:#267355}
+.pagina-resumo .resumo-valor-vermelho{color:#9b4743}
+.pagina-resumo .resumo-indicador-descricao{margin-top:5px;font-family:'JetBrains Mono',monospace;font-size:9px;color:#94a3b8;line-height:1.45}
+.pagina-resumo .resumo-alerta-verde{background:#f0f8f3;color:#235a42;border-color:#cde7d7}
+.pagina-resumo .resumo-alerta-vermelho{background:#fff3f1;color:#963f3c;border-color:#efd0cb}
+.pagina-resumo .resumo-alerta-cinza{background:#f8fafc;color:#475569;border-color:#e2e8f0}
+.pagina-resumo .resumo-categorias,.pagina-resumo .resumo-planejamento>div,.pagina-resumo .resumo-rodape{box-shadow:none}
+.pagina-resumo .resumo-categorias .rolagem-categorias{scrollbar-color:#cbd5e1 #f7f7f5}
+.pagina-resumo .resumo-categorias .rolagem-categorias::-webkit-scrollbar-track{background:#f7f7f5}
+.pagina-resumo .resumo-categorias .rolagem-categorias::-webkit-scrollbar-thumb{background:#cbd5e1}
+.pagina-resumo .resumo-categorias .text-primary,.pagina-resumo .resumo-planejamento .text-primary{color:#334155}
+.pagina-resumo .resumo-planejamento .text-secondary,.pagina-resumo .resumo-categorias .text-secondary{color:#267355}
+.pagina-resumo .resumo-planejamento .text-tertiary{color:#9b4743}
+.pagina-resumo .resumo-planejamento .bg-secondary-fixed{background:#f0f8f3}
+.pagina-resumo .resumo-planejamento .text-on-secondary-fixed{color:#235a42}
+.pagina-resumo .resumo-planejamento .rounded-full{border-radius:4px}
+.pagina-resumo .resumo-planejamento input[type=number]{color:#334155;accent-color:#334155}
+.pagina-resumo .resumo-planejamento .bg-surface-container-low{background:#fafaf9}
+.pagina-resumo .resumo-planejamento .bg-surface-container-high{background:#f1f5f9}
+@media(max-width:1150px){.pagina-resumo .resumo-indicadores{grid-template-columns:repeat(3,minmax(0,1fr))}.pagina-resumo .resumo-indicador:nth-child(3){border-right:0}.pagina-resumo .resumo-indicador:nth-child(-n+3){border-bottom:1px solid #e4e7ec}}
+@media(max-width:650px){.pagina-resumo .resumo-indicadores{grid-template-columns:repeat(2,minmax(0,1fr))}.pagina-resumo .resumo-indicador:nth-child(3){border-right:1px solid #e4e7ec}.pagina-resumo .resumo-indicador:nth-child(even){border-right:0}.pagina-resumo .resumo-indicador:nth-child(4){border-bottom:1px solid #e4e7ec}.pagina-resumo .resumo-indicador{min-height:126px;padding:15px 12px}.pagina-resumo .resumo-indicador-valor{font-size:23px}}

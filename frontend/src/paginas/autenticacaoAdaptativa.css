@@ -1,0 +1,50 @@
+/* A identidade de autenticação fica isolada do restante do sistema. */
+.autenticacao-brutalista {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.045) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.autenticacao-brutalista .font-heading { font-family: 'Space Grotesk', 'Inter', sans-serif; }
+.autenticacao-brutalista .font-mono { font-family: 'JetBrains Mono', monospace; }
+.autenticacao-brutalista button,
+.autenticacao-brutalista input,
+.autenticacao-brutalista section { border-radius: 0 !important; }
+.autenticacao-brutalista input:focus-visible { outline: 0; }
+
+/* Desktop: a autenticação ocupa somente uma viewport, sem rolagem da página.
+   Em telas baixas ou pequenas, a rolagem normal é mantida para não esconder campos. */
+@media (min-width: 1024px) and (min-height: 650px) {
+  .autenticacao-brutalista { height: 100dvh; min-height: 0; overflow: hidden; }
+  .autenticacao-grade { min-height: 0; height: 100%; }
+  .autenticacao-painel, .autenticacao-area-formulario { min-height: 0; height: 100%; }
+}
+@media (min-width: 1024px) and (max-height: 900px) {
+  .autenticacao-painel { padding-top: 18px; padding-bottom: 18px; }
+  .autenticacao-painel > div:first-child > div:first-child { padding-bottom: 12px; }
+  .autenticacao-painel .autenticacao-slogan { font-size: clamp(26px, 4.7vh, 45px); }
+  .autenticacao-painel .autenticacao-slogan + p { margin-top: 10px; line-height: 1.45; font-size: 12px; }
+  .autenticacao-cartao { padding: 18px 24px; }
+  .autenticacao-cabecalho { margin-bottom: 14px; padding-bottom: 12px; }
+  .autenticacao-titulo { margin-bottom: 15px; }
+  .autenticacao-formulario { row-gap: 11px; }
+  .autenticacao-brutalista .autenticacao-formulario input { min-height: 42px; padding-top: 8px; padding-bottom: 8px; }
+  .autenticacao-brutalista .autenticacao-formulario button[type="submit"] { min-height: 42px; padding-top: 8px; padding-bottom: 8px; }
+  .autenticacao-alternancia { margin-top: 15px; padding-top: 12px; }
+  .autenticacao-rodape { margin-top: 10px; }
+}
+@media (min-width: 1024px) and (max-height: 730px) {
+  .autenticacao-painel .autenticacao-slogan { font-size: clamp(25px, 4.2vh, 34px); }
+  .autenticacao-painel > div:first-child > div:nth-child(2) { padding-top: 16px; }
+  .autenticacao-painel > div:first-child > div:nth-child(3) { margin-top: 13px; }
+  .autenticacao-painel > div:first-child > div:nth-child(3) > div { padding-top: 8px; padding-bottom: 8px; }
+  .autenticacao-painel > div:last-child { margin-top: 10px; padding-top: 10px; }
+  .autenticacao-cartao { padding: 12px 18px; }
+  .autenticacao-cabecalho { margin-bottom: 10px; padding-bottom: 9px; }
+  .autenticacao-titulo { margin-bottom: 10px; }
+  .autenticacao-titulo p:last-child { margin-top: 4px; }
+  .autenticacao-formulario { row-gap: 8px; }
+  .autenticacao-alternancia { margin-top: 10px; padding-top: 9px; }
+  .autenticacao-rodape { margin-top: 6px; }
+}

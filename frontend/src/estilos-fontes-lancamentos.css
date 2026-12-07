@@ -1,0 +1,48 @@
+/* Identidade brutalista de Lançamentos. Todos os seletores são locais à página. */
+.pagina-lancamentos { color: #000; font-family: Inter, system-ui, sans-serif; min-width: 0; }
+.pagina-lancamentos :is(.font-serif,.font-heading) { font-family: 'Space Grotesk', system-ui, sans-serif; }
+.pagina-lancamentos :is(.font-mono,.lc-rotulo,.lc-nota,.lc-botao,.lc-botao-preto,.lc-etiqueta,.lc-chip,.lc-seletor,.lc-filtro) { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+.pagina-lancamentos :is(input,select,textarea,button,article,section,div[role='dialog']) { border-radius: 0 !important; accent-color: #000; }
+.pagina-lancamentos :is(input,select,textarea,button):focus-visible { outline: 2px solid #000; outline-offset: 2px; }
+.pagina-lancamentos button:disabled { cursor: not-allowed; opacity: .45; }
+.pagina-lancamentos .lc-painel { border: 2px solid #000; background: #fff; }
+.pagina-lancamentos .lc-sombra { box-shadow: 6px 6px 0 #000; }
+.pagina-lancamentos .lc-sombra-sm { box-shadow: 4px 4px 0 #000; }
+.pagina-lancamentos .lc-rotulo { display: block; font-size: 10px; font-weight: 700; line-height: 1.35; text-transform: uppercase; letter-spacing: .055em; margin-bottom: 5px; color: #000; }
+.pagina-lancamentos .lc-nota { color: #52525b; font-size: 10px; line-height: 1.5; text-transform: uppercase; letter-spacing: .035em; }
+.pagina-lancamentos .lc-campo { width: 100%; min-width: 0; height: 40px; border: 1px solid #000; background: #ebedee; color: #000; padding: 0 10px; font-size: 13px; transition: background .15s; }
+.pagina-lancamentos .lc-campo:focus { background: #fff; }
+.pagina-lancamentos .lc-campo:disabled { opacity: .65; cursor: not-allowed; }
+.pagina-lancamentos .lc-grupo { display: flex; gap: 3px; height: 40px; }
+.pagina-lancamentos .lc-seletor { flex: 1 1 0; min-width: 0; border: 1px solid #000; padding: 0 4px; background: #fff; font-size: 10px; font-weight: 700; text-transform: uppercase; }
+.pagina-lancamentos .lc-seletor[aria-pressed='true'], .pagina-lancamentos .lc-seletor:hover:not(:disabled) { background: #000; color: #fff; }
+.pagina-lancamentos :is(.lc-botao,.lc-botao-preto,.lc-chip,.lc-acao) { display: inline-flex; align-items: center; justify-content: center; gap: 5px; border: 1px solid #000; background: #fff; color: #000; font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 7px 12px; transition: background .15s, color .15s; }
+.pagina-lancamentos .lc-botao-preto, .pagina-lancamentos .lc-chip-ativo { background: #000; color: #fff; }
+.pagina-lancamentos :is(.lc-botao,.lc-chip:not(.lc-chip-ativo),.lc-acao):hover:not(:disabled) { background: #000; color: #fff; }
+.pagina-lancamentos :is(.lc-botao-preto,.lc-chip-ativo):hover:not(:disabled) { background: #fff; color: #000; }
+.pagina-lancamentos .lc-chip { min-height: 29px; padding: 4px 8px; overflow-wrap: anywhere; }
+.pagina-lancamentos .lc-etiqueta { display: inline-block; border: 1px solid #000; padding: 3px 6px; font-size: 10px; line-height: 1.3; font-weight: 600; text-transform: uppercase; overflow-wrap: anywhere; }
+.pagina-lancamentos .lc-acao { width: 29px; height: 29px; padding: 0; }
+.pagina-lancamentos .lc-erro { margin-top: 4px; color: #991b1b; font-size: 11px; font-weight: 600; }
+.pagina-lancamentos .lc-filtro { height: 36px; border: 1px solid #000; background: #fff; max-width: 100%; padding: 0 8px; font-size: 11px; font-weight: 600; text-transform: uppercase; }
+.pagina-lancamentos :is(.lc-grid-principal,.lc-grid-secundario,.lc-grid-divisao) { display: grid; grid-template-columns: minmax(0,1fr); align-items: start; gap: 10px; }
+.pagina-lancamentos .lc-rodape-form { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.pagina-lancamentos .lc-acoes-form { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-left: auto; }
+.pagina-lancamentos .lc-tabela th { background: #ebedee; border-bottom: 2px solid #000; border-right: 1px solid #d4d4d8; padding: 12px; font: 700 10px/1.4 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: .05em; }
+.pagina-lancamentos .lc-tabela td { border-right: 1px solid #d4d4d8; border-bottom: 1px solid #d4d4d8; padding: 10px 12px; vertical-align: middle; }
+.pagina-lancamentos .lc-tabela :is(th,td):last-child { border-right: 0; }
+.pagina-lancamentos .lc-tabela tbody tr:last-child td { border-bottom: 0; }
+@container (min-width: 500px) {
+  .pagina-lancamentos :is(.lc-grid-principal,.lc-grid-secundario,.lc-grid-divisao) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+.pagina-lancamentos #bloco-cadastro { container-type: inline-size; }
+/* Use a largura real do conteúdo, considerando a sidebar, e não a janela inteira. */
+@container (min-width: 850px) {
+  .pagina-lancamentos .lc-grid-principal { grid-template-columns: minmax(125px,1.15fr) minmax(170px,2fr) minmax(135px,1.35fr) minmax(140px,1.35fr) minmax(115px,1.1fr); }
+  .pagina-lancamentos .lc-grid-secundario { grid-template-columns: repeat(auto-fit,minmax(185px,1fr)); }
+  .pagina-lancamentos .lc-grid-divisao { grid-template-columns: minmax(140px,1.5fr) minmax(130px,1.2fr) minmax(110px,1fr) minmax(95px,.8fr) auto; align-items: end; }
+}
+
+.pagina-lancamentos [role="dialog"] { background: white; border: 2px solid black; box-shadow: 6px 6px 0 black; color: #000; max-height: 90vh; overflow-y: auto; }
+.pagina-lancamentos [role="dialog"] h2 { font-family: 'Space Grotesk', sans-serif; text-transform: uppercase; font-weight: 700; color: #000; font-size: 1.25rem; }
+.pagina-lancamentos [role="dialog"] label { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; color: #000; }

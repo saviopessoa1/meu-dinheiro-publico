@@ -1,0 +1,3 @@
+export default function EstadoVazio({ onCriar }) {
+  return <div className="flex flex-col items-center gap-3 bg-[#ebedee] px-5 py-12 text-center"><span className="flex h-12 w-12 items-center justify-center border-2 border-black bg-white font-mono text-xl font-bold">0</span><h3 className="font-heading text-2xl font-bold uppercase tracking-tight">Nenhum lançamento encontrado</h3><p className="max-w-md text-sm text-zinc-600">Não há movimentações para os filtros selecionados. Ajuste os filtros ou cadastre uma entrada ou saída.</p><button type="button" className="lc-botao-preto lc-sombra-sm mt-2" onClick={onCriar}>+ Novo lançamento</button></div>;
+}

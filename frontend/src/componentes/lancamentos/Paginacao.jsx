@@ -1,0 +1,3 @@
+export default function Paginacao({ pagina, totalPaginas, primeiro, ultimo, total, onMudarPagina }) {
+  return <nav aria-label="Paginação dos lançamentos" className="flex flex-wrap items-center justify-between gap-3 border-t-2 border-black bg-white p-4"><p className="lc-nota">Registros: <strong className="text-black">{primeiro}–{ultimo} de {total}</strong></p><div className="flex items-center gap-1.5"><button type="button" className="lc-botao" disabled={pagina <= 1} onClick={() => onMudarPagina(pagina-1)}>← Anterior</button><span className="lc-etiqueta bg-black !px-3 !py-2 text-white">{pagina} / {totalPaginas}</span><button type="button" className="lc-botao" disabled={pagina >= totalPaginas} onClick={() => onMudarPagina(pagina+1)}>Próximo →</button></div></nav>;
+}

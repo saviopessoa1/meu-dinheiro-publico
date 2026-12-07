@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    overscroll-behavior: none;
+  }
+}
+/* Barra de rolagem fina da lista de categorias (tela Resumo) */
+.rolagem-categorias {
+  scrollbar-width: thin;
+  scrollbar-color: #b4c5ff #eff4ff;
+}
+.rolagem-categorias::-webkit-scrollbar {
+  width: 6px;
+}
+.rolagem-categorias::-webkit-scrollbar-track {
+  background: #eff4ff;
+  border-radius: 9999px;
+}
+.rolagem-categorias::-webkit-scrollbar-thumb {
+  background: #b4c5ff;
+  border-radius: 9999px;
+}
+.rolagem-categorias::-webkit-scrollbar-thumb:hover {
+  background: #004ac6;
+}
+/* Tema brutalista-editorial da tela Contas e Cartões, inspirado no HTML fornecido. */
+.pagina-financeiro { color: #000; font-family: 'Inter', system-ui, sans-serif; }
+.pagina-financeiro .font-heading { font-family: 'Space Grotesk', sans-serif; }
+.pagina-financeiro .font-mono { font-family: 'JetBrains Mono', monospace; }
+.pagina-financeiro :is(input,select,textarea,button,article,section) { border-radius: 0 !important; }
+.pagina-financeiro :is(input,select,textarea) { accent-color: #000; }
+.pagina-financeiro :is(input,select,textarea):focus-visible { outline-color: #000; }
+.pagina-financeiro .font-serif { font-family: 'Space Grotesk', sans-serif; }
+
+.font-heading { font-family: 'Space Grotesk', system-ui, sans-serif; }
+
+/* Rolagem interna brutalista da tela Contas e Cartões */
+.rolagem-brutalista {
+  scrollbar-width: thin;
+  scrollbar-color: #000 #f4f4f5;
+}
+.rolagem-brutalista::-webkit-scrollbar {
+  width: 10px;
+}
+.rolagem-brutalista::-webkit-scrollbar-track {
+  background: #f4f4f5;
+  border-left: 1px solid #000;
+}
+.rolagem-brutalista::-webkit-scrollbar-thumb {
+  background: #000;
+  border: 2px solid #f4f4f5;
+}
+.rolagem-brutalista::-webkit-scrollbar-thumb:hover {
+  background: #27272a;
+}
